@@ -1,0 +1,20 @@
+{
+    "@@locale": "hi",
+    
+    "appName": "फार्मरसेतु — प्लांट स्कैन",
+    "camera": "कैमरा",
+    "gallery": "गैलरी",
+    "analysisDiagnosis": "एआई निदान", 
+    "recommendedAction": "सुझाई गई कार्रवाई",
+    "actionPrompt": "बीमार पत्ती की फोटो लें",
+    
+    "welcomeTitle": "फार्मरसेतु में आपका स्वागत है!",
+    "welcomeSubtitle": "स्मार्ट एआई अंतर्दृष्टि के साथ किसानों को सशक्त बनाना।",
+    "featureDiagnosisTitle": "तत्काल रोग निदान",
+    "featureDiagnosisDesc": "बस पौधे के पत्ते की फोटो खींचें और हमारा एआई संभावित रोगों की तुरंत पहचान करेगा।",
+    "featureLanguageTitle": "बहुभाषी समर्थन",
+    "featureLanguageDesc": "सलाह और जानकारी हिंदी, अंग्रेजी, तेलुगु और आने वाली और भाषाओं में प्राप्त करें!",
+    "featureAdviceTitle": "कार्रवाई योग्य सलाह",
+    "featureAdviceDesc": "अपनी फसलों का प्रभावी ढंग से इलाज करने के तरीके पर स्पष्ट, चरण-दर-चरण सिफारिशें प्राप्त करें।",
+    "getStartedButton": "शुरू करें"
+}

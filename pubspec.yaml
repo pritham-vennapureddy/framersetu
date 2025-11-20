@@ -1,0 +1,33 @@
+name: farmersetu
+description: "AI-powered Plant Disease Scanner with Multilingual Support."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0' # Use a standard SDK range for compatibility
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # Localization Dependencies
+  flutter_localizations: 
+    sdk: flutter
+  intl: ^0.20.2
+  
+  # Core Packages
+  cupertino_icons: ^1.0.8
+  image_picker: ^1.2.1
+  http: ^1.6.0
+  flutter_tts: ^4.2.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0 # Adjusted lint version for common use
+
+# --- CRITICAL CONFIGURATION ---
+flutter:
+  # Enable code generation for localization
+  generate: true 
+  uses-material-design: true

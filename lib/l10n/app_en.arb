@@ -1,0 +1,18 @@
+{
+    "@@locale": "en",
+    "appName": "FarmerSetu — Plant Scan",
+    "camera": "Camera",
+    "gallery": "Gallery",
+    "analysisDiagnosis": "AI Diagnosis", 
+    "recommendedAction": "Recommended Action",
+    "actionPrompt": "Take a photo of the affected leaf",
+    "welcomeTitle": "Welcome to FarmerSetu!",
+    "welcomeSubtitle": "Empowering farmers with smart AI insights.",
+    "featureDiagnosisTitle": "Instant Disease Diagnosis",
+    "featureDiagnosisDesc": "Just snap a photo of a plant leaf and our AI will quickly identify potential diseases.",
+    "featureLanguageTitle": "Multilingual Support",
+    "featureLanguageDesc": "Get advice and insights in English, Hindi, Telugu, and more languages to come!",
+    "featureAdviceTitle": "Actionable Advice",
+    "featureAdviceDesc": "Receive clear, step-by-step recommendations on how to treat your crops effectively.",
+    "getStartedButton": "Get Started"
+}
